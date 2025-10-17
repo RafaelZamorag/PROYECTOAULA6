@@ -1,0 +1,7 @@
+{
+  "name": "PROYECTOAULA",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
